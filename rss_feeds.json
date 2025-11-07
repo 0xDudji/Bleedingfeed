@@ -1,0 +1,44 @@
+{
+    "feeds": [
+        {
+            "name": "CVEFeed.io",
+            "url": "https://cvefeed.io/rssfeed/severity/high.xml",
+            "category": "CVE"
+        },
+        {
+            "name": "Exploit Database",
+            "url": "https://www.exploit-db.com/rss.xml",
+            "category": "Exploit"
+        },
+        {
+            "name": "BleepingComputer",
+            "url": "https://www.bleepingcomputer.com/feed/",
+            "category": "News"
+        },
+        {
+            "name": "The Hacker News",
+            "url": "https://feeds.feedburner.com/TheHackersNews?format=xml",
+            "category": "News"
+        },
+        {
+            "name": "Threatpost",
+            "url": "https://threatpost.com/feed/",
+            "category": "News"
+        },
+        {
+            "name": "Dark Reading",
+            "url": "https://fetchrss.com/rss/66d8989d2b5f16783b02985266d89aa395676b22f40c40f2.atom",
+            "category": "News"
+        },
+        {
+            "name": "Zero Day Initiative",
+            "url": "https://www.zerodayinitiative.com/blog?format=rss",
+            "category": "Research"
+        },
+        {
+            "name": "Wired Security",
+            "url": "https://www.wired.com/feed/category/security/latest/rss",
+            "category": "News"
+        }
+    ]
+}
